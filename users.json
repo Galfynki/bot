@@ -1,0 +1,16 @@
+{
+  "student": {
+    "password": "student",
+    "role": "student"
+  },
+  "admin": {
+    "password": "admin",
+    "role": "admin"
+  },
+  "Sch_Bas": {
+    "password": "123456",
+    "role": "student",
+    "full_name": "YR Sch",
+    "email": "xiomizsdx@gmail.com"
+  }
+}
